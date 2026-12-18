@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Update Ranzu — Sarkari Jobs, Admit Card, Result 2026</title>
+  <style>
+    :root {
+      --red: #c80000;
+      --navy: #0a1f44;
+      --bg: #f4f6f9;
+      --border: #cfd8e3;
+      --text: #111827;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+    }
+    a { color: #003399; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Header & Nav */
+    .top-banner {
+      background: var(--red);
+      color: #fff;
+      text-align: center;
+      padding: 16px 12px;
+    }
+    .top-banner h1 { margin: 0; font-size: 30px; letter-spacing: 0.5px; }
+    .top-banner p { margin: 4px 0 0; font-size: 14px; font-weight: bold; }
+
+    .nav-bar {
+      background: var(--navy);
+      color: #fff;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 6px 14px;
+      padding: 10px 12px;
+    }
+    .nav-bar a { color: #fff; font-size: 13px; font-weight: bold; padding: 4px 6px; }
+    .nav-bar input {
+      padding: 6px 10px;
+      border-radius: 4px;
+      border: none;
+      min-width: 220px;
+      font-size: 13px;
+    }
+
+    .container { max-width: 1120px; margin: 14px auto; padding: 0 10px; }
+
+    .intro-box {
+      background: #fff;
+      border: 1px solid var(--border);
+      padding: 12px;
+      text-align: center;
+      margin-bottom: 12px;
+    }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 8px; }
+    .btn {
+      display: inline-block;
+      padding: 8px 16px;
+      border-radius: 5px;
+      color: #fff !important;
+      font-weight: bold;
+      font-size: 13px;
+      text-decoration: none !important;
+    }
+    .btn-wa { background: #16a34a; }
+    .btn-tg { background: #0284c7; }
+
+    /* Highlight Grid */
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+    .tile {
+      color: #fff !important;
+      font-weight: bold;
+      font-size: 13px;
+      text-align: center;
+      padding: 12px 8px;
+      border-radius: 3px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 54px;
+      text-decoration: none !important;
+    }
+    .c1 { background: #d90429; }
+    .c2 { background: #ea580c; }
+    .c3 { background: #c026d3; }
+    .c4 { background: #1d4ed8; }
+    .c5 { background: #854d0e; }
+    .c6 { background: #0284c7; }
+    .c7 { background: #4c0519; }
+    .c8 { background: #15803d; }
+
+    /* Main 3-Column Board */
+    .board-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .card {
+      background: #fff;
+      border: 2px solid var(--red);
+    }
+    .card-title {
+      background: var(--red);
+      color: #fff;
+      text-align: center;
+      font-size: 18px;
+      font-weight: bold;
+      padding: 8px;
+      margin: 0;
+    }
+    .card ul {
+      list-style: disc;
+      padding: 10px 16px 10px 28px;
+      margin: 0;
+    }
+    .card li { margin-bottom: 7px; font-size: 13px; }
+    .view-more {
+      display: block;
+      text-align: center;
+      font-weight: bold;
+      padding: 8px;
+      border-top: 1px solid var(--border);
+      background: #fafafa;
+    }
+
+    /* Secondary 3-Column Sections */
+    .section-box {
+      background: #fff;
+      border: 1px solid var(--border);
+      margin-bottom: 14px;
+    }
+    .section-hdr {
+      background: var(--navy);
+      color: #fff;
+      padding: 8px 12px;
+      font-size: 16px;
+      font-weight: bold;
+      margin: 0;
+    }
+    .section-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0;
+    }
+    .section-grid ul {
+      margin: 0;
+      padding: 10px 14px 10px 28px;
+      border-right: 1px solid #e5e7eb;
+    }
+    .section-grid ul:last-child { border-right: none; }
+    .section-grid li { margin-bottom: 6px; font-size: 13px; }
+
+    /* Info & FAQ */
+    .info-block {
+      background: #fff;
+      border: 1px solid var(--border);
+      padding: 14px;
+      margin-bottom: 14px;
+      font-size: 13px;
+    }
+    .info-block h2 { margin: 0 0 6px; font-size: 17px; color: var(--navy); }
+    .disclaimer {
+      background: #fff7ed;
+      border-left: 4px solid #ea580c;
+      padding: 10px 12px;
+      margin-top: 10px;
+      font-size: 12px;
+    }
+
+    footer {
+      background: var(--navy);
+      color: #fff;
+      text-align: center;
+      padding: 16px 12px;
+      font-size: 12px;
+    }
+    footer a { color: #93c5fd; margin: 0 6px; }
+
+    /* Modal for detail view */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.6);
+      z-index: 999;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+    }
+    .modal {
+      background: #fff;
+      max-width: 680px;
+      width: 100%;
+      max-height: 88vh;
+      overflow: auto;
+      border-radius: 6px;
+      padding: 16px;
+      border: 2px solid var(--navy);
+    }
+    .modal table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 13px; }
+    .modal th, .modal td { border: 1px solid #cbd5e1; padding: 7px; text-align: left; }
+    .modal th { background: #f1f5f9; }
+    .close-btn {
+      float: right;
+      background: var(--red);
+      color: #fff;
+      border: none;
+      padding: 5px 10px;
+      cursor: pointer;
+      border-radius: 4px;
+      font-weight: bold;
+    }
+
+    @media (max-width: 900px) {
+      .highlights { grid-template-columns: repeat(2, 1fr); }
+      .board-3, .section-grid { grid-template-columns: 1fr; }
+      .section-grid ul { border-right: none; border-bottom: 1px solid #e5e7eb; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="top-banner">
+    <h1>DIGITAL UPDATE RANZUU</h1>
+    <p>DigitalUpdateRanzu.in — Latest Jobs, Admit Card, Result, Admission &amp; Yojana</p>
+  </header>
+
+  <nav class="nav-bar" aria-label="Primary Navigation">
+    <a href="#top">Home</a>
+    <a href="#latest-jobs">Latest Job</a>
+    <a href="#admit-cards">Admit Card</a>
+    <a href="#results">Result</a>
+    <a href="#admission">Admission</a>
+    <a href="#syllabus">Syllabus</a>
+    <a href="#answer-key">Answer Key</a>
+    <a href="#documents">Documents</a>
+    <a href="#disclaimer-box">Disclaimer</a>
+    <a href="admin.php">Admin</a>
+    <input id="searchInput" type="search" placeholder="Search job, result, admit card..." aria-label="Search updates" />
+  </nav>
+
+  <main id="top" class="container">
+    <section class="intro-box">
+      <strong>Digital Update Ranzu</strong> — Get Online Form, Results, Admit Card, Answer Key, Syllabus, Career News, Sarkari Yojana, Scholarship &amp; CSC Updates.
+      <div class="cta-row">
+        <a class="btn btn-wa" href="#whatsapp-channel">Join WhatsApp Channel</a>
+        <a class="btn btn-tg" href="#telegram-channel">Join Telegram Channel</a>
+      </div>
+    </section>
+
+    <section class="highlights" aria-label="Top Highlights">
+      <a class="tile c1" href="#" data-open="CM Kamal Yojana Online Form 2026">CM Kamal Yojana Online Form 2026</a>
+      <a class="tile c2" href="#" data-open="Daily 5 Minutes Meditation & Crack Exams">Daily 5 Minutes Meditation &amp; Crack Exams</a>
+      <a class="tile c3" href="#" data-open="SSC CHSL 10+2 Tier-I Admit Card 2026">SSC CHSL 10+2 Tier-I Admit Card 2026</a>
+      <a class="tile c4" href="#" data-open="UP Polytechnic JEECUP Admission Form 2027">UP Polytechnic JEECUP Admission Form 2027</a>
+      <a class="tile c5" href="#" data-open="UP Police Constable Form (2954 Posts)">UP Police Constable Form (2954 Posts)</a>
+      <a class="tile c6" href="#" data-open="Assam Rifles Technical / Tradesman Form">Assam Rifles Technical / Tradesman Form</a>
+      <a class="tile c7" href="#" data-open="UP Anganwadi Bharti Online Form 2026">UP Anganwadi Bharti Online Form 2026</a>
+      <a class="tile c8" href="#" data-open="UPTET February Online Form 2027">UPTET February Online Form 2027</a>
+    </section>
+
+    <!-- Main 3-Column Board -->
+    <section class="board-3">
+      <div id="results" class="card">
+        <h2 class="card-title">Results</h2>
+        <ul class="filter-list">
+          <li><a href="#" data-open="RRB Section Controller Result 2026 – Out">RRB Section Controller Result 2026 – Out</a></li>
+          <li><a href="#" data-open="IBPS RRB 15th Officer Scale-I Pre Score Card 2026">IBPS RRB 15th Officer Scale-I Pre Score Card 2026</a></li>
+          <li><a href="#" data-open="CLAT 2027 Exam Result – Out">CLAT 2027 Exam Result – Out</a></li>
+          <li><a href="#" data-open="RRB ALP CBAT Exam Result / Score Card 2026">RRB ALP CBAT Exam Result / Score Card 2026</a></li>
+          <li><a href="#" data-open="UPSSSC Lekhpal Final Result 2026 – Out">UPSSSC Lekhpal Final Result 2026 – Out</a></li>
+          <li><a href="#" data-open="IBPS Clerk (CSA) 16th Pre Result 2026 – Out">IBPS Clerk (CSA) 16th Pre Result 2026 – Out</a></li>
+          <li><a href="#" data-open="UPSSSC Junior Engineer JE (Agriculture) Eligibility Result 2026">UPSSSC Junior Engineer JE (Agriculture) Eligibility Result 2026</a></li>
+          <li><a href="#" data-open="UPSC Engineering Services Final Result 2026">UPSC Engineering Services Final Result 2026</a></li>
+          <li><a href="#" data-open="SSC Combined Hindi Translators JHT Result 2026">SSC Combined Hindi Translators JHT Result 2026</a></li>
+          <li><a href="#" data-open="KVS NVS Teaching & Non-Teaching Final Result 2026 – Updated">KVS NVS Teaching &amp; Non-Teaching Final Result 2026 – Updated</a></li>
+          <li><a href="#" data-open="UPSSSC PET Revised Answer Key 2026">UPSSSC PET Revised Answer Key 2026</a></li>
+          <li><a href="#" data-open="UPCISB UP Co-operative Bank Various Post Final Result 2026">UPCISB UP Co-operative Bank Various Post Final Result 2026</a></li>
+          <li><a href="#" data-open="SSC CPO SI CAPF Paper-I Answer Key 2026 – Out">SSC CPO SI CAPF Paper-I Answer Key 2026 – Out</a></li>
+          <li><a href="#" data-open="Indian Coast Guard AC 01/2027 Batch Final Result">Indian Coast Guard AC 01/2027 Batch Final Result</a></li>
+          <li><a href="#" data-open="IBPS SO XVI Mains Score Card 2026">IBPS SO XVI Mains Score Card 2026</a></li>
+          <li><a href="#" data-open="UPTET Revised Result 2026 – Out">UPTET Revised Result 2026 – Out</a></li>
+          <li><a href="#" data-open="SSC JHT 2025 Final Result – Out">SSC JHT 2025 Final Result – Out</a></li>
+          <li><a href="#" data-open="Allahabad High Court RO / ARO / CA Answer Key 2026">Allahabad High Court RO / ARO / CA Answer Key 2026</a></li>
+          <li><a href="#" data-open="UPPSC Pre Answer Key 2026 – Out">UPPSC Pre Answer Key 2026 – Out</a></li>
+          <li><a href="#" data-open="RPSC AAE Merit List with Marks 2026">RPSC AAE Merit List with Marks 2026</a></li>
+          <li><a href="#" data-open="RSSB REET Upper Teacher Final Result 2026">RSSB REET Upper Teacher Final Result 2026</a></li>
+          <li><a href="#" data-open="RSSB Forester Short List For DV 2026">RSSB Forester Short List For DV 2026</a></li>
+          <li><a href="#" data-open="RSSB Jamadar Grade-II Short List For DV 2026">RSSB Jamadar Grade-II Short List For DV 2026</a></li>
+          <li><a href="#" data-open="UPSC IES / ISS Final Result 2026">UPSC IES / ISS Final Result 2026</a></li>
+          <li><a href="#" data-open="Bihar STET Answer Key 2026 – Out">Bihar STET Answer Key 2026 – Out</a></li>
+        </ul>
+        <a class="view-more" href="#results">View More</a>
+      </div>
+
+      <div id="admit-cards" class="card">
+        <h2 class="card-title">Admit Cards</h2>
+        <ul class="filter-list">
+          <li><a href="#" data-open="Haryana HTET Admit Card 2026">Haryana HTET Admit Card 2026</a></li>
+          <li><a href="#" data-open="UPSSSC Livestock Extension Officer Admit Card 2026">UPSSSC Livestock Extension Officer Admit Card 2026</a></li>
+          <li><a href="#" data-open="UPSSSC Veterinary Pharmacist Admit Card 2026">UPSSSC Veterinary Pharmacist Admit Card 2026</a></li>
+          <li><a href="#" data-open="ISRO URSC Various Post Exam Date 2026">ISRO URSC Various Post Exam Date 2026</a></li>
+          <li><a href="#" data-open="RPSC APO Mains Exam Date 2026">RPSC APO Mains Exam Date 2026</a></li>
+          <li><a href="#" data-open="Railway RRB Station Master Exam Date 2026">Railway RRB Station Master Exam Date 2026</a></li>
+          <li><a href="#" data-open="UPESSC UP TGT Exam City Details 2026">UPESSC UP TGT Exam City Details 2026</a></li>
+          <li><a href="#" data-open="Railway RRB Isolated Categories Exam Date 2026">Railway RRB Isolated Categories Exam Date 2026</a></li>
+          <li><a href="#" data-open="RSSB CET Graduate Level Exam Date 2026">RSSB CET Graduate Level Exam Date 2026</a></li>
+          <li><a href="#" data-open="UPSSSC Auditor / Assistant Accountant Admit Card 2026">UPSSSC Auditor / Assistant Accountant Admit Card 2026</a></li>
+          <li><a href="#" data-open="UPSSSC Vidhan Bhawan Guard / Fire Guard Admit Card 2026">UPSSSC Vidhan Bhawan Guard / Fire Guard Admit Card 2026</a></li>
+          <li><a href="#" data-open="HSSC Police Constable PMT Admit Card 2026">HSSC Police Constable PMT Admit Card 2026</a></li>
+          <li><a href="#" data-open="RRB NTPC Graduate Level Exam City Details 2026">RRB NTPC Graduate Level Exam City Details 2026</a></li>
+          <li><a href="#" data-open="CISF ASI Paramedical Staff Exam City Details 2026">CISF ASI Paramedical Staff Exam City Details 2026</a></li>
+          <li><a href="#" data-open="RRVUNL Junior Assistant Admit Card 2026">RRVUNL Junior Assistant Admit Card 2026</a></li>
+          <li><a href="#" data-open="UPCISB UP Cooperative Bank Various Post Typing Test Admit Card 2026">UPCISB UP Cooperative Bank Various Post Typing Test Admit Card 2026</a></li>
+          <li><a href="#" data-open="IIT GATE 2027 Subject Wise Exam Date">IIT GATE 2027 Subject Wise Exam Date</a></li>
+          <li><a href="#" data-open="NICL Administrative Officer Mains Admit Card 2026">NICL Administrative Officer Mains Admit Card 2026</a></li>
+          <li><a href="#" data-open="CTET Exam Admit Card 2026">CTET Exam Admit Card 2026</a></li>
+          <li><a href="#" data-open="CWC Assistant Manager & Junior Executive Admit Card 2026">CWC Assistant Manager &amp; Junior Executive Admit Card 2026</a></li>
+          <li><a href="#" data-open="UP PGT Teacher Admit Card 2026">UP PGT Teacher Admit Card 2026</a></li>
+          <li><a href="#" data-open="RRB NTPC 10+2 UG Application Status 2026">RRB NTPC 10+2 UG Application Status 2026</a></li>
+          <li><a href="#" data-open="MPESB Primary and Secondary Teachers MSPSTET Admit Card 2026">MPESB Primary and Secondary Teachers MSPSTET Admit Card 2026</a></li>
+          <li><a href="#" data-open="SSC CHSL 10+2 Tier-I Admit Card 2026">SSC CHSL 10+2 Tier-I Admit Card 2026</a></li>
+          <li><a href="#" data-open="UPSC EPFO / APFC Admit Card 2026">UPSC EPFO / APFC Admit Card 2026</a></li>
+        </ul>
+        <a class="view-more" href="#admit-cards">View More</a>
+      </div>
+
+      <div id="latest-jobs" class="card">
+        <h2 class="card-title">Latest Jobs</h2>
+        <ul class="filter-list">
+          <li><a href="#" data-open="CM Kamal Yojana 2026">CM Kamal Yojana 2026</a></li>
+          <li><a href="#" data-open="UP Police SI Confidential ASI Clerk, Accounts Online Form 2026 – Start">UP Police SI Confidential ASI Clerk, Accounts Online Form 2026 – Start</a></li>
+          <li><a href="#" data-open="UP Police Constable Online Form 2026 (2954 Posts)">UP Police Constable Online Form 2026 (2954 Posts)</a></li>
+          <li><a href="#" data-open="AFCAT 01/2027 Batch Online Form – Last Date Today">AFCAT 01/2027 Batch Online Form – Last Date Today</a></li>
+          <li><a href="#" data-open="HTET Online Form 2027 – Start">HTET Online Form 2027 – Start</a></li>
+          <li><a href="#" data-open="UPTET Exam 2027 Online Form">UPTET Exam 2027 Online Form</a></li>
+          <li><a href="#" data-open="Indian Navy 10+2 B.Tech Cadet Entry July 2027 Online Form – Start">Indian Navy 10+2 B.Tech Cadet Entry July 2027 Online Form – Start</a></li>
+          <li><a href="#" data-open="ASRB ICAR Technical Assistant Online Form 2026 – Last Date Extended">ASRB ICAR Technical Assistant Online Form 2026 – Last Date Extended</a></li>
+          <li><a href="#" data-open="Bihar BSEB DElEd 2027 Online Form – Date Extend">Bihar BSEB DElEd 2027 Online Form – Date Extend</a></li>
+          <li><a href="#" data-open="Bank of Maharashtra Generalist Officer Online Form 2026">Bank of Maharashtra Generalist Officer Online Form 2026</a></li>
+          <li><a href="#" data-open="UP Police SI Online Form 2026 (1668 Posts)">UP Police SI Online Form 2026 (1668 Posts)</a></li>
+          <li><a href="#" data-open="RRC ER Apprentice Online Form 2026 (3304 Posts)">RRC ER Apprentice Online Form 2026 (3304 Posts)</a></li>
+          <li><a href="#" data-open="BPSC Agriculture Various Post Online Form 2026">BPSC Agriculture Various Post Online Form 2026</a></li>
+          <li><a href="#" data-open="BPSC AGEQD Online Form 2026 – Start">BPSC AGEQD Online Form 2026 – Start</a></li>
+          <li><a href="#" data-open="UKSSSC Graduate Level Online Form 2026">UKSSSC Graduate Level Online Form 2026</a></li>
+          <li><a href="#" data-open="RBI Bank Officer Grade-A Online Form 2026">RBI Bank Officer Grade-A Online Form 2026</a></li>
+          <li><a href="#" data-open="UP Polytechnic JEECUP 2027 Online Form">UP Polytechnic JEECUP 2027 Online Form</a></li>
+          <li><a href="#" data-open="Exim Bank Management Trainee, Manager Online Form 2026 – Date Extend">Exim Bank Management Trainee, Manager Online Form 2026 – Date Extend</a></li>
+          <li><a href="#" data-open="UP Anganwadi Bharti Online Form 2026 (Updated)">UP Anganwadi Bharti Online Form 2026 (Updated)</a></li>
+          <li><a href="#" data-open="National Seeds NSCL Various Post Online Form 2026">National Seeds NSCL Various Post Online Form 2026</a></li>
+          <li><a href="#" data-open="UKSSSC SI & Other Post Online Form 2026">UKSSSC SI &amp; Other Post Online Form 2026</a></li>
+          <li><a href="#" data-open="Indian Coast Guard AC 01/2028 Batch Online Form">Indian Coast Guard AC 01/2028 Batch Online Form</a></li>
+          <li><a href="#" data-open="UKSSSC Constable Various Post Online Form 2026">UKSSSC Constable Various Post Online Form 2026</a></li>
+          <li><a href="#" data-open="BPSC District Arts & Culture Officer Online Form 2026">BPSC District Arts &amp; Culture Officer Online Form 2026</a></li>
+          <li><a href="#" data-open="BPSC Exploration & Excavation Officer/Assistant Director Online Form 2026">BPSC Exploration &amp; Excavation Officer/Assistant Director Online Form 2026</a></li>
+        </ul>
+        <a class="view-more" href="#latest-jobs">View More</a>
+      </div>
+    </section>
+
+    <!-- Secondary Sections -->
+    <section id="answer-key" class="section-box">
+      <h2 class="section-hdr">Answer Key, Documents &amp; Admission</h2>
+      <div class="section-grid">
+        <ul class="filter-list">
+          <li><strong>Answer Key</strong></li>
+          <li><a href="#" data-open="Indian Coast Guard CGEPT 01/2027 & 02/2027 Answer Key – Out">Indian Coast Guard CGEPT 01/2027 &amp; 02/2027 Answer Key – Out</a></li>
+          <li><a href="#" data-open="HPPSC HPAS Answer Key 2026 – Out">HPPSC HPAS Answer Key 2026 – Out</a></li>
+          <li><a href="#" data-open="NCL Assistant Foreman Answer Key 2026 – Out">NCL Assistant Foreman Answer Key 2026 – Out</a></li>
+          <li><a href="#" data-open="BHEL Artisan Various Trade Post Answer Key 2026">BHEL Artisan Various Trade Post Answer Key 2026</a></li>
+          <li><a href="#" data-open="Bihar BSSC Stenographer Answer Key 2026">Bihar BSSC Stenographer Answer Key 2026</a></li>
+          <li><a href="#" data-open="SSC Junior Engineer JE (Telecom) Answer Key 2026 – Out">SSC Junior Engineer JE (Telecom) Answer Key 2026 – Out</a></li>
+          <li><a href="#" data-open="Supreme Court SCI Court Master Answer Key 2026">Supreme Court SCI Court Master Answer Key 2026</a></li>
+        </ul>
+        <ul id="documents" class="filter-list">
+          <li><strong>Documents</strong></li>
+          <li><a href="#" data-open="NIELIT CCC Online Form, Admit Card, Result 2026">NIELIT CCC Online Form, Admit Card, Result 2026</a></li>
+          <li><a href="#" data-open="UP Scholarship Online Form 2026-27">UP Scholarship Online Form 2026-27</a></li>
+          <li><a href="#" data-open="Rajasthan Uttar Matric Scholarship 2026">Rajasthan Uttar Matric Scholarship 2026</a></li>
+          <li><a href="#" data-open="Aadhar Card Download, Correction, Status 2026">Aadhar Card Download, Correction, Status 2026</a></li>
+          <li><a href="#" data-open="PAN Card Registration, Correction & Other Service 2026">PAN Card Registration, Correction &amp; Other Service 2026</a></li>
+          <li><a href="#" data-open="UP Income, Cast, Residential Certificate Online Verification 2026">UP Income, Cast, Residential Certificate Online Verification 2026</a></li>
+          <li><a href="#" data-open="Bihar Income, Cast, Residential Certificate Online Apply & Verification 2026">Bihar Income, Cast, Residential Certificate Online Apply &amp; Verification 2026</a></li>
+        </ul>
+        <ul id="admission" class="filter-list">
+          <li><strong>Admission</strong></li>
+          <li><a href="#" data-open="NTA CMAT 2027 Online Form">NTA CMAT 2027 Online Form</a></li>
+          <li><a href="#" data-open="UP Free TABLET / Laptop E KYC Portal 2026">UP Free TABLET / Laptop E KYC Portal 2026</a></li>
+          <li><a href="#" data-open="NTA AISSEE 2027 Online Form">NTA AISSEE 2027 Online Form</a></li>
+          <li><a href="#" data-open="NTA NIFTEE Online Form 2027">NTA NIFTEE Online Form 2027</a></li>
+          <li><a href="#" data-open="Bihar BSEB DELED Spot Admission 2025-27">Bihar BSEB DELED Spot Admission 2025-27</a></li>
+          <li><a href="#" data-open="BCECE Mop-Up Revised Counselling Schedule 2025">BCECE Mop-Up Revised Counselling Schedule 2025</a></li>
+          <li><a href="#" data-open="UP Polytechnic JEECUP Online Counseling 2025">UP Polytechnic JEECUP Online Counseling 2025</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="syllabus" class="section-box">
+      <h2 class="section-hdr">10th/ITI Jobs, Outsourcing Jobs &amp; Syllabus</h2>
+      <div class="section-grid">
+        <ul class="filter-list">
+          <li><strong>10th/ITI Jobs</strong></li>
+          <li><a href="#" data-open="UPSSSC Junior Engineer JE (Electrical) Online Form 2026">UPSSSC Junior Engineer JE (Electrical) Online Form 2026</a></li>
+          <li><a href="#" data-open="MPESB MP Police Constable Driver Online Form 2026">MPESB MP Police Constable Driver Online Form 2026</a></li>
+          <li><a href="#" data-open="ITBP HC (Motor Mechanic) Online Form 2026">ITBP HC (Motor Mechanic) Online Form 2026</a></li>
+          <li><a href="#" data-open="RRC SR Apprentice Online Form 2026 (4471 Posts)">RRC SR Apprentice Online Form 2026 (4471 Posts)</a></li>
+          <li><a href="#" data-open="Odisha Anganwadi Bharti Online Form 2026">Odisha Anganwadi Bharti Online Form 2026</a></li>
+        </ul>
+        <ul class="filter-list">
+          <li><strong>Outsourcing Jobs</strong></li>
+          <li><a href="#" data-open="UP Mahoba ECCE Educator Online Form 2026">UP Mahoba ECCE Educator Online Form 2026</a></li>
+          <li><a href="#" data-open="UP Varanasi ECCE Educator Online Form 2026">UP Varanasi ECCE Educator Online Form 2026</a></li>
+          <li><a href="#" data-open="UP Ayodhya ECCE Educator Online Form 2026">UP Ayodhya ECCE Educator Online Form 2026</a></li>
+          <li><a href="#" data-open="UP Prayagraj ECCE Educator Online Form 2026">UP Prayagraj ECCE Educator Online Form 2026</a></li>
+          <li><a href="#" data-open="UP Lucknow / Kanpur ECCE Educator Online Form 2026">UP Lucknow / Kanpur ECCE Educator Online Form 2026</a></li>
+        </ul>
+        <ul class="filter-list">
+          <li><strong>Syllabus</strong></li>
+          <li><a href="#" data-open="ASRB ICAR Technical Assistant Online Form 2026">ASRB ICAR Technical Assistant Online Form 2026</a></li>
+          <li><a href="#" data-open="UPPSC Various Posts Online Form 2026">UPPSC Various Posts Online Form 2026</a></li>
+          <li><a href="#" data-open="RRB Junior Engineer JE Answer Key 2026">RRB Junior Engineer JE Answer Key 2026</a></li>
+          <li><a href="#" data-open="BPSC School Teacher TRE 4.0 Online Form 2026 (33,320 Posts)">BPSC School Teacher TRE 4.0 Online Form 2026 (33,320 Posts)</a></li>
+          <li><a href="#" data-open="Bank Of Baroda LBO Admit Card 2026 – Out">Bank Of Baroda LBO Admit Card 2026 – Out</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="disclaimer-box" class="info-block">
+      <h2>About Digital Update Ranzu &amp; FAQ</h2>
+      <p><strong>What is Digital Update Ranzu?</strong> An informational portal for government job notifications, admit cards, results, syllabus, and schemes.</p>
+      <p><strong>How to verify details?</strong> Always cross-check dates, fees, and eligibility from the official department notification before applying.</p>
+      <div class="disclaimer">
+        <strong>Disclaimer:</strong> Digital Update Ranzu is not associated with any government body or official department. All links/details are for informational purposes only; verify from official notifications.
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <a href="#top">Home</a> |
+      <a href="#latest-jobs">Latest Job</a> |
+      <a href="#admit-cards">Admit Card</a> |
+      <a href="#results">Result</a> |
+      <a href="#disclaimer-box">Disclaimer</a> |
+      <a href="admin.php">Admin</a>
+    </div>
+    <p style="margin:8px 0 0;">Copyright &copy; 2026 Digital Update Ranzu</p>
+  </footer>
+
+  <!-- Detail Modal Template -->
+  <div id="detailModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <button id="closeModal" class="close-btn" type="button">Close X</button>
+      <h2 id="modalTitle" style="margin-top:0;color:var(--navy);"></h2>
+      <p id="modalShortInfo"><strong>Short Information:</strong> Update details, eligibility, fee, and direct links (replace with official department URLs).</p>
+      <table id="modalDatesTable">
+        <tr><th>Important Dates</th><th>Fee / Age</th></tr>
+        <tr><td>As per Official Notification</td><td>Check Official Portal</td></tr>
+      </table>
+      <table id="modalLinksTable">
+        <tr><th>Useful Important Links</th><th>Action</th></tr>
+        <tr><td>Apply Online / Check Result</td><td><a href="#" onclick="return false;">Official Link Placeholder</a></td></tr>
+        <tr><td>Download Notification PDF</td><td><a href="#" onclick="return false;">PDF Placeholder</a></td></tr>
+      </table>
+    </div>
+  </div>
+
+  <script>
+    const modal = document.getElementById('detailModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalShortInfo = document.getElementById('modalShortInfo');
+    const modalDatesTable = document.getElementById('modalDatesTable');
+    const modalLinksTable = document.getElementById('modalLinksTable');
+
+    function safeUrl(url) {
+      try {
+        const u = new URL(url, window.location.href);
+        return (u.protocol === 'http:' || u.protocol === 'https:') ? u.href : '#';
+      } catch {
+        return '#';
+      }
+    }
+
+    function openPostModal(item) {
+      modalTitle.textContent = item.title || '';
+      modalShortInfo.innerHTML =
+        `<strong>Short Information:</strong> ${item.short_info || 'Update details, eligibility, fee, and direct links (verify from official notification).'}`;
+
+      modalDatesTable.innerHTML = `
+        <tr><th>Important Dates</th><th>Fee / Age</th></tr>
+        <tr>
+          <td>${item.dates || 'As per Official Notification'}</td>
+          <td>${item.fee || '-'} | ${item.age || '-'}</td>
+        </tr>`;
+
+      const applyHref = safeUrl(item.apply_url || '#');
+      const pdfHref = safeUrl(item.pdf_url || '#');
+
+      modalLinksTable.innerHTML = `
+        <tr><th>Useful Important Links</th><th>Action</th></tr>
+        <tr><td>Apply Online / Check Result</td><td><a href="${applyHref}" target="_blank" rel="noopener">Open Link</a></td></tr>
+        <tr><td>Download Notification PDF</td><td><a href="${pdfHref}" target="_blank" rel="noopener">Download PDF</a></td></tr>`;
+
+      modal.style.display = 'flex';
+    }
+
+    // Bind static items
+    document.querySelectorAll('[data-open]').forEach(el => {
+      el.addEventListener('click', (e) => {
+        e.preventDefault();
+        openPostModal({ title: el.getAttribute('data-open') });
+      });
+    });
+
+    document.getElementById('closeModal').addEventListener('click', () => modal.style.display = 'none');
+    modal.addEventListener('click', (e) => { if (e.target === modal) modal.style.display = 'none'; });
+
+    // Live search across all lists
+    const searchInput = document.getElementById('searchInput');
+    function applySearch() {
+      const q = searchInput.value.trim().toLowerCase();
+      document.querySelectorAll('.filter-list li').forEach(li => {
+        if (li.querySelector('strong')) return;
+        const match = li.textContent.toLowerCase().includes(q);
+        li.style.display = match ? '' : 'none';
+      });
+    }
+    searchInput.addEventListener('input', applySearch);
+
+    // Sync posts from PHP/JSON Admin API
+    const sectionMap = {
+      results: '#results .filter-list',
+      admit_cards: '#admit-cards .filter-list',
+      latest_jobs: '#latest-jobs .filter-list',
+      answer_key: '#answer-key .filter-list',
+      documents: '#documents .filter-list',
+      admission: '#admission .filter-list',
+      iti_jobs: '#syllabus .section-grid ul:nth-child(1)',
+      outsourcing_jobs: '#syllabus .section-grid ul:nth-child(2)',
+      syllabus: '#syllabus .section-grid ul:nth-child(3)'
+    };
+
+    fetch('api-posts.php')
+      .then(r => r.ok ? r.json() : null)
+      .then(data => {
+        if (!data) return;
+        Object.entries(sectionMap).forEach(([key, selector]) => {
+          const ul = document.querySelector(selector);
+          const items = data[key];
+          if (!ul || !Array.isArray(items)) return;
+          [...items].reverse().forEach(item => {
+            const li = document.createElement('li');
+            const a = document.createElement('a');
+            a.href = safeUrl(item.apply_url || '#');
+            a.textContent = item.title || '';
+            a.addEventListener('click', e => { e.preventDefault(); openPostModal(item); });
+            li.appendChild(a);
+            const anchor = ul.querySelector('li strong') ? ul.children[1] : ul.firstChild;
+            ul.insertBefore(li, anchor || null);
+          });
+        });
+        applySearch();
+      })
+      .catch(() => {});
+  </script>
+</body>
+</html>
